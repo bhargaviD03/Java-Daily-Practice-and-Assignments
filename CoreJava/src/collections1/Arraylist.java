@@ -1,20 +1,81 @@
 package collections1;
 import java.util.ArrayList;
+import java.util.Collection;
 import java.util.Iterator;
 import java.util.ListIterator;
 
 public class Arraylist {
-
+	
+	//properties 
+	//Continuous data allocation
+	//Default capacity -10
+	//heterogeneous Data -allowed
+	//Duplicates  -allowed
+	//Order of insertion - follow
+	//Null insertions -allowed and Duplicate Null insertions -allowed
+	//Constructors -3 // zero parameterized ,parameterized(int initialCapaity),zero parameterized(collections)
+	//Resize array - current capacity * 3/2 +1 ;
+	//Internal DataStructure - Resize array
+	// Fast for retrieving elements using index
+	
+	// Methods 
+	 // add(),addAll(),addAll(index,value),retainAll(),remove(),removeAll(),
+	//get(),set(),size(),trimToSize(),isEmpty(),sort(),subString(),addFirst(),addLast()
+	
+	// how many ways to Access-4 ways
+	// For Loop
+	//For Each - Enhanced for loop
+	//Iterator
+	//Listiterator
+	
+	// Heirarchy
+	//                Iterable(interface)
+	//					 /|\ extend
+	//				 Collection(interface)
+	//                   /|\ extend
+	//					List(interface)
+	//					 /|\ 				
+	//  AbstractList      | Implements
+	//		/|\ 		  |
+	//       |--extend--ArrayList(Class)
+	
+	// Time Complexity
+	// Before Resizing -O(1)
+	// After Resizing -O(n)
+	
+	//Constructors
 	public Arraylist(int initialCapacity) {
 		
 	}
+	public Arraylist() {
+		
+	}
+	public Arraylist(Collection c1) {
+		
+	}
+	
+//	### **Advantages**
+//
+//	- Easy to use.
+//	- Fast retrieval using indexes.
+//	- Automatically resizes.
+//	- Allows duplicates.
+//
+//	### **Disadvantages**
+//
+//	- Inserting or deleting elements in the middle may require shifting elements.
+//	- Not synchronized.
+//	- May require resizing when capacity is exhausted.
+//
+	
 	public static void main(String[] args) {
 		ArrayList arr = new ArrayList();
 		arr.add(10);
 		arr.add(20);
 		arr.add(null);
 		arr.add("hello");
-		
+		arr.addFirst("Java");
+		arr.addLast("Programming");
 		ArrayList arr1 = new ArrayList();
 		
 		arr1.add("hi guys");
